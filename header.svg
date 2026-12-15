@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 244" width="1120" height="244" role="img" aria-labelledby="title">
+<title id="title">Sulaiman Shahbain — Software Engineer</title>
+<defs><linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#101825"/><stop offset="1" stop-color="#112f40"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#65e7c4"/><stop offset="1" stop-color="#6faaff"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="244" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="244" fill="url(#bg)"/>
+<g stroke="url(#ink)" stroke-width="1.65" fill="none">
+<path opacity="0.32" d="M 635 280 C 770 220 788 -100 924 52 S 1100 130 1170 34"/>
+<path opacity="0.35" d="M 635 275 C 770 210 788 -85 924 58 S 1100 117 1170 29"/>
+<path opacity="0.37" d="M 635 270 C 770 200 788 -70 924 64 S 1100 104 1170 24"/>
+<path opacity="0.40" d="M 635 265 C 770 190 788 -55 924 70 S 1100 91 1170 19"/>
+<path opacity="0.42" d="M 635 260 C 770 180 788 -40 924 76 S 1100 78 1170 14"/>
+<path opacity="0.45" d="M 635 255 C 770 170 788 -25 924 82 S 1100 65 1170 9"/>
+<path opacity="0.48" d="M 635 250 C 770 160 788 -10 924 88 S 1100 52 1170 4"/>
+<path opacity="0.50" d="M 635 245 C 770 150 788 5 924 94 S 1100 39 1170 -1"/>
+<path opacity="0.53" d="M 635 240 C 770 140 788 20 924 100 S 1100 26 1170 -6"/>
+<path opacity="0.55" d="M 635 235 C 770 130 788 35 924 106 S 1100 13 1170 -11"/>
+<path opacity="0.58" d="M 635 230 C 770 120 788 50 924 112 S 1100 0 1170 -16"/>
+<path opacity="0.61" d="M 635 225 C 770 110 788 65 924 118 S 1100 -13 1170 -21"/>
+<path opacity="0.63" d="M 635 220 C 770 100 788 80 924 124 S 1100 -26 1170 -26"/>
+<path opacity="0.66" d="M 635 215 C 770 90 788 95 924 130 S 1100 -39 1170 -31"/>
+<path opacity="0.68" d="M 635 210 C 770 80 788 110 924 136 S 1100 -52 1170 -36"/>
+<path opacity="0.71" d="M 635 205 C 770 70 788 125 924 142 S 1100 -65 1170 -41"/>
+<path opacity="0.74" d="M 635 200 C 770 60 788 140 924 148 S 1100 -78 1170 -46"/>
+<path opacity="0.76" d="M 635 195 C 770 50 788 155 924 154 S 1100 -91 1170 -51"/>
+<path opacity="0.79" d="M 635 190 C 770 40 788 170 924 160 S 1100 -104 1170 -56"/>
+<path opacity="0.81" d="M 635 185 C 770 30 788 185 924 166 S 1100 -117 1170 -61"/>
+<path opacity="0.84" d="M 635 180 C 770 20 788 200 924 172 S 1100 -130 1170 -66"/>
+<path opacity="0.87" d="M 635 175 C 770 10 788 215 924 178 S 1100 -143 1170 -71"/>
+<path opacity="0.89" d="M 635 170 C 770 0 788 230 924 184 S 1100 -156 1170 -76"/>
+<path opacity="0.92" d="M 635 165 C 770 -10 788 245 924 190 S 1100 -169 1170 -81"/>
+</g>
+<g font-family="Verdana,DejaVu Sans,sans-serif"><text x="51" y="119" fill="#f4f8ff" font-size="55" font-weight="700" letter-spacing="-2">Sulaiman Shahbain</text>
+<path d="M55 167h34" stroke="#6ce3c3" stroke-width="4"/>
+<text x="106" y="174" fill="#a0efdf" font-family="DejaVu Sans Mono,monospace" font-size="20" letter-spacing="4">SOFTWARE ENGINEER</text></g></g></svg>
